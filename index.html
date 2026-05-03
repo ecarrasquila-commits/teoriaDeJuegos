@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Teoría de Juegos con Procedimiento</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Analizador de Teoría de Juegos</h2>
+
+    <div class="controls">
+        <span>Dimensiones:</span>
+        <input type="number" id="rows" value="2" min="2" max="6"> x
+        <input type="number" id="cols" value="2" min="2" max="6">
+        <button onclick="generarMatriz()">Reiniciar Tabla</button>
+    </div>
+
+    <div id="tabla-container"></div>
+    <button class="btn-resolver" onclick="iniciarResolucion()">RESOLVER PASO A PASO</button>
+
+    <div id="pantalla-procedimiento"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
